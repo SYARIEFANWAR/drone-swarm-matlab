@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center">
   <img src="assets/logos/logo_ub.png" alt="Universitas Brawijaya" height="80" />
   &nbsp;&nbsp;&nbsp;&nbsp;
@@ -120,3 +121,6 @@ Five drones take off from scattered positions and assemble into an aerodynamic V
 ## License
 
 Released for educational, research, and control systems engineering showcase purposes using MATLAB.
+=======
+
+>>>>>>> 4bb1e8b6bd851690a1b89a5a387af9e1e91941be
